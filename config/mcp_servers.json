@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "weather": {
+      "enabled": true,
+      "transport": "stdio",
+      "command": "${PYTHON}",
+      "args": ["-m", "mcp_servers.weather_server.server"],
+      "description": "Provides current weather, forecasts, and weather alerts via Open-Meteo (with mock fallback)."
+    },
+    "travel": {
+      "enabled": true,
+      "transport": "stdio",
+      "command": "${PYTHON}",
+      "args": ["-m", "mcp_servers.travel_server.server"],
+      "description": "Provides tourist places, nearby attractions, route info, and trip suitability analysis."
+    }
+  }
+}
